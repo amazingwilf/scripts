@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+
+LIGHT=$(printf "%.0f\n" `light -G`)
+
+printf "^c#98c379^󰃠  ^c#61afef^$LIGHT%%"

@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+
+echo "^c#98c379^  ^c#61afef^$(date '+%l:%M %P') "
+

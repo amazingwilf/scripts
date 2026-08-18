@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+
+current=`pulsemixer --get-volume | cut -d' ' -f1`
+status=`pulsemixer --get-mute`
+
+if [[ "$status" -eq "1" ]]; then
+    echo "^c#98c379^󰖁  ^ c#5c5855^Muted"
+else
+    echo "^c#98c379^   ^c#61afef^$current%"
+fi
